@@ -37,7 +37,7 @@ jobs:
     steps:
       # Checkout the code in the repository
       - name: Checkout the files
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Deploy the code to the EC2 instance
       - name: Deploy to Server
